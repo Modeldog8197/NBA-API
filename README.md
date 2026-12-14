@@ -2,6 +2,9 @@
 
 ## Player Lab website
 
+<img width="1049" height="521" alt="image" src="https://github.com/user-attachments/assets/bfed360f-900d-4cd4-8d73-a2992775c0fb" />
+
+
 **Live site: [NBA Player Lab](https://modeldog8197.github.io/NBA-API/)**
 
 **[Shot analysis](https://modeldog8197.github.io/NBA-API/shot-lab/)** — complete ten-season archive, 2,111,521 recorded shots, 1,477 players and 5,492 player-seasons.
